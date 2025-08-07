@@ -40,7 +40,7 @@ jobs:
             npm run start -- --configFile "../../project/bender-runner.config.json" --browser "chrome" --fullRun "fullRun" --repoPath "../project/"
   test_firefox:
     docker:
-      - image: cimg/node:10.24.0-browsers
+      - image: cimg/node:10.24.1-browsers
     steps:
       - browser-tools/install-browser-tools
       - checkout
