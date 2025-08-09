@@ -6,7 +6,7 @@
   "license": "For licensing, see LICENSE.md or https://ckeditor.com/legal/ckeditor-licensing-options/",
   "devDependencies": {
     "benderjs": "~0.2.1",
-    "benderjs-chai": "~0.2.0",
+    "benderjs-chai": "~0.3.0",
     "benderjs-mocha": "~0.1.2"
   }
 }
