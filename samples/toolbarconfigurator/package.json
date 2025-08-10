@@ -7,6 +7,6 @@
   "devDependencies": {
     "benderjs": "~0.2.1",
     "benderjs-chai": "~0.2.0",
-    "benderjs-mocha": "~0.1.2"
+    "benderjs-mocha": "~0.3.2"
   }
 }
